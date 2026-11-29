@@ -4730,7 +4730,7 @@
                 image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dmvrmpm-fb05a38a-d6a8-4375-8860-fc6a0af9578c.png/v1/fit/w_828,h_1086/glamrock_endo_by_siresquawks_dmvrmpm-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZG12cm1wbS1mYjA1YTM4YS1kNmE4LTQzNzUtODg2MC1mYzZhMGFmOTU3OGMucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.-6oSm5XcwM3GaNgLpZWRxJfJXXzL1a4X2657Uxywrxs",
                 Jp: "2",
                 power: "40",
-                Map: "Front",
+                Map: "Halls",
                 effect: "<br>This card cannot attack if there's an active card in its path. When an active card in its path deactivates, add a \"Virus\" counter to this card or an Adjacent one. UPON VIRUS: Pay 20% to play a \"Glamrock Endo\" token in your front row {2 JP Endo | Animatronic \"This card cannot attack if there's an active card in its path.\"}, if you did, Reactitvate this card.",
             }, {
                 name: "Glamrock Endo {token}",
@@ -6162,7 +6162,7 @@
                 Jp: "4",
                 power: "H100",
                 Map: "Uber",
-                effect: "<br><i>Defender (This card may block an attack from any path).</i> ONCE PER TURN: You may deactivate [Spirit] you control to deal 1 damage for each card deactivated. You must use this effect on your turn or else you must return this card to your hand the draw 1.",
+                effect: "<br><i>Defender (This card may block an attack from any path).</i> ONCE PER TURN: You may deactivate [Spirit] you control to deal 1 damage for each card deactivated. You must use this effect on your turn or else you must return this card to your hand then draw 1.",
             }, {
                 name: "Charlie (Novels) \"Charlie Emily\", \"Charlie 3\"",
                 origin: "Silver Eyes",
@@ -9981,7 +9981,7 @@
                 effect: " WHEn pLAYED: Reveal the top card of your deck, if its a \"Happiest Day\" or [Child Spirit] add it to your hand, play it for -10%, or if not- ARCHIVE it.",
             }, {
                 name: "Exotic Butters",
-                origin: "Sister Loction",
+                origin: "Sister Location",
                 set: "FCGX-Promo-005",
                 credit: "Scott Cawthon",
                 rarity: "☆☆☆☆",
