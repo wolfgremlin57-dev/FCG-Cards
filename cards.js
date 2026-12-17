@@ -2995,13 +2995,13 @@
             }, /*{
                 name: "???",
                 origin: "Other",
-                set: "FCG1-Cawthon Chaos-242",
+                set: "FCG1-Cawthon Chaos-232",
                 credit: "SireSquawks/jjRobotnik",
                 rarity: "",
-                type: "???",
+                type: "",
                 image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dh9h0m0-281f7acc-8dea-4d91-ac4f-d94695ae22dd.png/v1/fit/w_828,h_1160/fnaf_tcg_card_back__credit_to_jjrobotnik__by_siresquawks_dh9h0m0-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTc5MyIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGg5aDBtMC0yODFmN2FjYy04ZGVhLTRkOTEtYWM0Zi1kOTQ2OTVhZTIyZGQucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.hm94fQYYYdwSMIfNbtB9P0hyXtRChtfKpPVbNDd7knA",
-                power: "0W",
-                Map: "Off Map",
+                power: "_Null",
+                Map: "",
                 effect: " HOAX. This card doesn't exist, it never has...",
             },*/ {
                 name: "Funtime Foxy (87) \"UN-Mangle, Toy Foxy\"",
