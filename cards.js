@@ -2992,7 +2992,7 @@
                 power: "H100",
                 Map: "Off Map",
                 effect: "<br><i>REQUIREMENT: At least 5 cards in your salvage, including a 100% cost card.</i> PERSISTENt. When a character is played on the Map- it MUST attack (including rETIREd cards). For any card to attack, their their player must discard a card from their hand. START OF EITHER TURN: Whoever's turn it is must Draw cards to ensure they have at least 5 cards in hand. Trigger this effect for both players when this card is played from your hand, then both players Draw 1.",
-            }, {
+            }, /*{
                 name: "???",
                 origin: "Other",
                 set: "FCG1-Cawthon Chaos-242",
@@ -3003,7 +3003,7 @@
                 power: "0W",
                 Map: "Off Map",
                 effect: " HOAX. This card doesn't exist, it never has...",
-            }, {
+            },*/ {
                 name: "Funtime Foxy (87) \"UN-Mangle, Toy Foxy\"",
                 origin: "FNAF 2{Other}",
                 set: "FCG1-Cawthon Chaos-233",
@@ -3089,11 +3089,11 @@
                 rarity: "☆☆☆",
                 design: "Child",
                 type: "Spirit",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkr0myk-effaaa29-445f-4124-b14d-3be58c6d7c03.png/v1/fit/w_828,h_1086/fritz_v3_by_siresquawks_dkr0myk-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGtyMG15ay1lZmZhYWEyOS00NDVmLTQxMjQtYjE0ZC0zYmU1OGM2ZDdjMDMucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.2M1UoiJfXOA86i1FOR4TNNKgGH7rqlrB5dx2AN9FAWU",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkr0myk-7c199e34-7903-4a3e-a18b-cca9d469c75b.png/v1/fit/w_586,h_768/fritz_v3_by_siresquawks_dkr0myk-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6Ii9mL2Y5MmQ1NWNhLTg0NDEtNDMzZS1iODE4LWVlYjE1MmE4YjhlYS9ka3IwbXlrLTdjMTk5ZTM0LTc5MDMtNGEzZS1hMThiLWNjYTlkNDY5Yzc1Yi5wbmciLCJ3aWR0aCI6Ijw9NTg2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.lVWMeWhDrCEHii97F_HE5xZBb43sE5801vV2l8xZjnI",
                 Jp: "0",
                 power: "30",
                 Map: "Off Map",
-                effect: "<br>When you add a counter to a card on the map- you may Deactivate this card to Draw 1 for every 2 counters on it. START OF YOUR TURN: If you control a \"Foxy\" and have less than 30% power- set your power to 30%.",
+                effect: "<br>When you add a counter to a card in play, you may deactivate this card to reveal the top cards of your deck for every counter now on that card (Max 5), then add a card among them to your hand, then ARCHIVE. START OF YOUR TURN: If you control a \"Foxy\" and have less than 30% power- set your power to 30%.",
             }, {
                 name: "Susie",
                 origin: "Other",
