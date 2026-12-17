@@ -190,8 +190,8 @@
                 credit: "SireSquawks/Scott Cawthon",
                 rarity: "☆",
                 type: "Location/Customization",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dl6xrpn-9c50724b-2bce-4832-ad43-3f0952f323f7.png/v1/fit/w_828,h_1086/freddy_fazbear_s_pizza_by_siresquawks_dl6xrpn-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGw2eHJwbi05YzUwNzI0Yi0yYmNlLTQ4MzItYWQ0My0zZjA5NTJmMzIzZjcucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.BLT-QQcIwB-URkgmoUnCayd3bIQ3hOp6iBT5YztrXQI",
-                power: "10G",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dl6xrpn-2bbec511-1239-4e37-a923-15fb0f6ee533.png/v1/fit/w_586,h_768/freddy_fazbear_s_pizza_by_siresquawks_dl6xrpn-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6Ii9mL2Y5MmQ1NWNhLTg0NDEtNDMzZS1iODE4LWVlYjE1MmE4YjhlYS9kbDZ4cnBuLTJiYmVjNTExLTEyMzktNGUzNy1hOTIzLTE1ZmIwZjZlZTUzMy5wbmciLCJ3aWR0aCI6Ijw9NTg2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.uB2amoSAvB5jjAXPIuV8-qENmTzuH4I8EjR5l7xeDMs",
+                power: "30",
                 Map: "Off Map",
                 effect: "<br><i>Persistent (keep this Customization in play).</i><br>When you play a card whose name starts with \"Freddy\", \"Bonnie\", \"Chica\", \"Foxy\", or \"Golden\" you may deactive this card to reactivate a card adjacent to that card and Reveal the top 4 cards of your deck to play an [Animatronic] among them for its play cost -20%, Then ARCHIVE the rest.",
             }, {
@@ -223,10 +223,10 @@
                 credit: "Scott Cawthon",
                 rarity: "☆",
                 type: "Customization",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkvgj81-6fdb5b1f-66e8-4286-9352-dd8dba7df977.png/v1/fit/w_828,h_1086/jumpscare_by_siresquawks_dkvgj81-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGt2Z2o4MS02ZmRiNWIxZi02NmU4LTQyODYtOTM1Mi1kZDhkYmE3ZGY5NzcucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.icmTFDSOVHnZPh8hGVDwZgCUtPmMShlEfqv1Ua-WZ98",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkvgj81-30851da8-c00e-46af-a2d5-14fb1304f463.png/v1/fit/w_586,h_768/jumpscare_by_siresquawks_dkvgj81-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6Ii9mL2Y5MmQ1NWNhLTg0NDEtNDMzZS1iODE4LWVlYjE1MmE4YjhlYS9ka3ZnajgxLTMwODUxZGE4LWMwMGUtNDZhZi1hMmQ1LTE0ZmIxMzA0ZjQ2My5wbmciLCJ3aWR0aCI6Ijw9NTg2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.Ls2AL8RWySFs_hfAQkiJOmqgGc7G0YeC-Rfq6kPEioA",
                 power: "40",
                 Map: "Off Map",
-                effect: "<br>Characters on your Opponent's Map can't Block cards with more JP than them until the end of your turn. This does not affect {Defender} cards",
+                effect: "<br>Characters on your Opponent's Map of a chosen [Design] or [Type] can't Block until the end of your turn. If a card is a {Defender}, they are no longer treated as such while this effect is applied, but can block normally.",
             }, {
                 name: "The Fan",
                 origin: "FNAF 1",
