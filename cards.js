@@ -1835,7 +1835,7 @@
                 Jp: "0",
                 power: "40",
                 Map: "Off Map",
-                effect: "SCRAP this card to play a card with a cost of 40% or less from your salvage for no cost. WHEN PLAYED: Return a \"Afton\" or \"Spring\" card (Cannot be \"Adventure SpringBonnie\") from your salvage to your hand, then Discard the Top card of your deck.",
+                effect: "<br>SCRAP this card to play a card with a cost of 40% or less from your salvage for no cost. WHEN PLAYED: Return a \"Afton\" or \"Spring\" card (Cannot be \"Adventure Springbonnie\") from your salvage to your hand, then Discard the Top card of your deck.",
             }, {
                 name: "Adventure Fredbear",
                 origin: "FNAF World",
@@ -3442,7 +3442,7 @@
                 Jp: "3",
                 power: "70",
                 Map: "Left_Hall",
-                effect: " REQUIREMENt: Discard a [Child] from your hand. WHEN PLAYED: Draw 2 and Heal 2. ONCE PER TURN: Returning a [Child] from your salvage to your deck bottom to Deal 1 Damage.",
+                effect: "<br><i>REQUIREMENT: Discard a [Child] from your hand.</i> WHEN PLAYED: Draw 2 and Heal 2. ONCE PER TURN: Returning a [Child] from your salvage to your deck bottom to Deal 1 Damage.",
             }, {
                 name: "Great Escape Golden Freddy",
                 origin: "FNAF AR",
