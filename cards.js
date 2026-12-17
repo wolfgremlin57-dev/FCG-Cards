@@ -2016,7 +2016,7 @@
                 name: "Endo Army",
                 origin: "FNAF World",
                 set: "FCG1-Cawthon Chaos-153 (Alt Art)",
-                credit: "Rainbow Entity",
+                credit: "Rainbow3ntity",
                 rarity: "☆☆",
                 type: "Customization",
                 image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dktc4id-a0b62313-d518-419d-9cba-d6078ce4b828.png/v1/fit/w_750,h_984/endo_army_alt_art_v3__art_by_rainbowentity__by_siresquawks_dktc4id-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGt0YzRpZC1hMGI2MjMxMy1kNTE4LTQxOWQtOWNiYS1kNjA3OGNlNGI4MjgucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.uTxRnuFugHBIzO3Zt6gkk5aWVy7BzRNZsUpfj_kMBl8",
