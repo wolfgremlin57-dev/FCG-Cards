@@ -2921,7 +2921,7 @@
                 Jp: "4",
                 power: "H100",
                 Map: "Omni",
-                effect: "<br><i>REQUIREMENT: Have 10 [Spirit], [Springlock] &/or \"Golden\" cards in your salvage.</i><br>This card may:<br>*be WORN by an [Adult Human].<br>*Have its requirement ignored to be played rETIREd and Deactivated.<br>*Be played from your hand when a \"Golden Freddy\" you control is killed for its cost -10% for every point of JP that \"Golden Freddy\" had.<br> WHEN PLAYED: If this cards requirements are met, add a +2 JP counter to it, and it's an uNSTOPPABLe, aGGRESSIVe, dEFENDEr, whose base JP can't be lowered by effects.",
+                effect: "<br><i>REQUIREMENT: Have 10 [Spirit], [Springlock] &/or \"Golden\" cards in your salvage.</i><br>This card may:<br>*be WORN by an [Adult Human].<br>*Have its requirement ignored to be played rETIREd and Deactivated.<br>*Be played from your hand when a \"Golden Freddy\" you control is killed for its cost -10% for every point of JP that \"Golden Freddy\" had. WHEN Played: If this cards requirements are met, add a +2 JP counter to it, and it's an uNSTOPPABLe, aGGRESSIVe, dEFENDEr, whose base JP can't be lowered by effects.",
             }, {
                 name: "DeeDee",
                 origin: "Ultimate Custom Night/FNAF World",
