@@ -2917,11 +2917,11 @@
                 rarity: "☆☆☆☆",
                 design: "Bear",
                 type: "Springlock",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkui8s6-841a73ec-b8af-4651-875d-952fe1dfcb9c.png/v1/fit/w_828,h_1086/fredbear_by_siresquawks_dkui8s6-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGt1aThzNi04NDFhNzNlYy1iOGFmLTQ2NTEtODc1ZC05NTJmZTFkZmNiOWMucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.NglvTquFsdq99Bs1ueJypAYp1IohWSEmIiHmQHsJB5E",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkui8s6-3b2f07c7-3a94-4092-b9e9-94313eac7bb5.png/v1/fit/w_586,h_768/fredbear_by_siresquawks_dkui8s6-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6Ii9mL2Y5MmQ1NWNhLTg0NDEtNDMzZS1iODE4LWVlYjE1MmE4YjhlYS9ka3VpOHM2LTNiMmYwN2M3LTNhOTQtNDA5Mi1iOWU5LTk0MzEzZWFjN2JiNS5wbmciLCJ3aWR0aCI6Ijw9NTg2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.SZZfKMbomTILNCPKLQbdEWe7-eYpdtoXcUDTMwYnPgc",
                 Jp: "4",
                 power: "H100",
                 Map: "Omni",
-                effect: "<br><i>REQUIREMENT: 5 \"Fredbear\", [Springlock] and/or \"Golden\" cards in your salvage; ignore this requirement when using this card special play effect.</i><br>This card may be WORN by an [Adult].<br>When a \"Golden Freddy\" you control is killed- you may play this card where it was with a +2 JP counter on it for it's cost. When played this way it's JP can't be lowered by outside effects, and this card becomes uNSTOPPABLe, aGGRESSIVe, and a dEFENDEr.",
+                effect: "<br><i>REQUIREMENT: Have 10 [Spirit], [Springlock] &/or \"Golden\" cards in your salvage.</i><br>This card may:<br>*be WORN by an [Adult Human].<br>*Have its requirement ignored to be played rETIREd and Deactivated.<br>*Be played from your hand when a \"Golden Freddy\" you control is killed for its cost -10% for every point of JP that \"Golden Freddy\" had.<br> WHEN PLAYED: If this cards requirements are met, add a +2 JP counter to it, and it's an uNSTOPPABLe, aGGRESSIVe, dEFENDEr, whose base JP can't be lowered by effects.",
             }, {
                 name: "DeeDee",
                 origin: "Ultimate Custom Night/FNAF World",
