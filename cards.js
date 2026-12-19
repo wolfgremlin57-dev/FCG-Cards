@@ -7114,7 +7114,7 @@
                 Jp: "4",
                 power: "90",
                 Map: "Uber",
-                effect: "<br><i>REQUIREMENT: This card must be played on a card that can WEAR it.</i><br>This card can be WORN by a [Human]. Retired.<br>Take 1 damage if you with to Block with this card. ONCE PER TURN: Kill the card that is WEARING this card to enable it to attack for the turn (this card won't be Killed) AGONY: When you kill one of your own cards with an effect, Heal 1.",
+                effect: "<br><i>REQUIREMENT: This card must be played on a card that can WEAR it.</i><br>This card can be WORN by a [Human]. Retired.<br>Take 1 damage if you wish to Block with this card. ONCE PER TURN: Kill the card that is WEARING this card to enable it to attack for the turn (this card won't be Killed) AGONY: When you kill one of your own cards with an effect, Heal 1.",
             }, {
                 name: "Birthday Gummy",
                 origin: "Fazbear Frights",
