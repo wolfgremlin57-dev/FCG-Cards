@@ -5803,7 +5803,7 @@
                 Jp: "1",
                 power: "40",
                 Map: "Front/Left_Office",
-                effect: " START OF YOUR TURN: Discard the Top card of your deck, if it was [Endo] or \"Funtime\" card you may play an \"Endo\" Token in your front row that's treated as a \"Funtime\" card. <br>ONCE PER TURN: Kill [Endo] cards you control to give this card +1 JP for each killed [Endo] card until your next turn.",
+                effect: " START OF YOUR TURN: Discard the Top card of your deck, if it was [Endo] or \"Funtime\" card you may play an \"Endo\" Token in your front row that's treated as a \"Funtime\" card. ONCE PER TURN: Kill [Endo] cards you control to give this card +1 JP for each killed [Endo] card until your next turn.",
             }, {
                 name: "Ruined Music Man",
                 origin: "Help Wanted 2",
