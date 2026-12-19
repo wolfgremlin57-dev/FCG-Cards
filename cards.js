@@ -4686,7 +4686,7 @@
                 rarity: "☆☆☆",
                 design: "Bear",
                 type: "Animatronic",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkpm7ze-d213263b-ab5e-4d76-a714-ed71f38a097d.png/v1/fit/w_828,h_1086/glamrock_freddy_v3_by_siresquawks_dkpm7ze-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGtwbTd6ZS1kMjEzMjYzYi1hYjVlLTRkNzYtYTcxNC1lZDcxZjM4YTA5N2QucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.PyuOg1COR-diYXYBaTZZhyNIWtGiaPRGFfzhLOEF3yw",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dkpm7ze-4a3341ea-919c-4f0e-a966-6a08533a74a4.png/v1/fit/w_828,h_1086/glamrock_freddy_v3_by_siresquawks_dkpm7ze-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGtwbTd6ZS00YTMzNDFlYS05MTljLTRmMGUtYTk2Ni02YTA4NTMzYTc0YTQucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.peUCNlCVbu1WuYJoyJnGszswUGp_i4qHs-g3-ZClEk8",
                 Jp: "3",
                 power: "70",
                 Map: "Halls",
