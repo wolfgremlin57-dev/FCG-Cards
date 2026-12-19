@@ -1167,7 +1167,7 @@
                 Jp: "1",
                 power: "10G",
                 Map: "Right_Hall",
-                effect: "<br>While you control another \"Nightmare\" card on your map- this card becomes a dEFENDEr. BEFORE ATTACKING: Play a \"Nightmare Cuupcake\" token in an open space in your Opponents front row {1 Jp Cupcake | Illusion \"When Killed: The player with this card on their map takes 1 damage\"}. There may only be 1 \"Nightmare Cupcake\" token currently in play.",
+                effect: "<br>While you control another \"Nightmare\" card on your map- this card becomes a dEFENDEr. BEFORE ATTACKING: Play a \"Nightmare Cupcake\" token in an open space in your Opponents front row {1 Jp Cupcake | Illusion \"When Killed: The player with this card on their map takes 1 damage\"}. There may only be 1 \"Nightmare Cupcake\" token currently in play.",
             }, {
                 name: "Nightmare Cupcake {token}",
                 origin: "FNAF 4",
