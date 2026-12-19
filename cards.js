@@ -7944,7 +7944,7 @@
                 Jp: "0",
                 power: "20",
                 Map: "Uber",
-                effect: "<br>This card can't kill cards by fighting. This card can't by fighting. This card can't attack. You may SCRAP this card to refresh the {Per Turn} effect of a \"Mimic\" or \"Murray\" card you control so that it may be used again this turn. WHEN KILLED: If you don't control an [Endo] \"Mimic\", you may play one from your hand from your hand for its cost -50%. If you already do have one, you may still play one from -50% if this card was killed by fighting.",
+                effect: "<br>This card can't kill cards by fighting. This card can't attack. You may SCRAP this card to refresh the {Per Turn} effect of a \"Mimic\" or \"Murray\" card you control so that it may be used again this turn. WHEN KILLED: If you don't control an [Endo] \"Mimic\", you may play one from your hand from your hand for its cost -50%. If you already do have one, you may still play one from -50% if this card was killed by fighting.",
             }, {
                 name: "Rory (Tales)",
                 origin: "Tales from the Pizzaplex",
