@@ -3907,7 +3907,7 @@
                 rarity: "☆☆☆☆",
                 design: "Boss",
                 type: "Game/???",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dht48dn-a3211f9b-c846-43cc-8fea-da31c5f5ed5a.png/v1/fit/w_828,h_1160/dreamgeist_by_siresquawks_dht48dn-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDIwMCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGh0NDhkbi1hMzIxMWY5Yi1jODQ2LTQzY2MtOGZlYS1kYTMxYzVmNWVkNWEucG5nIiwid2lkdGgiOiI8PTMwMDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.sfHwSUAPQNrCPkKPiDwPI0WZLkWS5prBFKw_Op6uIVo",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/f92d55ca-8441-433e-b818-eeb152a8b8ea/uujhe.png/v1/fit/w_828,h_1086/dreamgeist_by_siresquawks_dnjylyh-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvdS9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvdXVqaGUucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.WCXPqNRTy3feSlyeIKD4sjemmxFVF_HmX13tVWhR_DY",
                 Jp: "(-1)",
                 power: "60",
                 Map: "OfficeLR",
