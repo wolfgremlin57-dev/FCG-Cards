@@ -6160,7 +6160,7 @@
                 Jp: "4",
                 power: "80",
                 Map: "OfficeLR",
-                effect: "<br><i>REQUIREMENT: A \"Micheal Brooks\" card or \"Novel\" cards whose costs total 100%.</i><br>This card can by WORN by any [Human]. END OF YOUR TURN: If this card is active- deactivate this card. If was already deactivated- kill a card on your map: you may negate this effect by deactivating 2 \"Novel\" cards you control.",
+                effect: "<br><i>REQUIREMENT: A \"Michael Brooks\" card or \"Novel\" cards whose costs total 100%.</i><br>This card can by WORN by any [Human]. END OF YOUR TURN: If this card is active- deactivate this card. If was already deactivated- kill a card on your map: you may negate this effect by deactivating 2 \"Novel\" cards you control.",
             }, {
                 name: "Yellow Bear \"Golden Freddy (Novels), Michael Brooks\"",
                 origin: "Silver Eyes",
@@ -6513,7 +6513,7 @@
                 Map: "Left_Office",
                 effect: "<br><i>REQUIREMENT: You must have a \"Freddy\", a \"Bonnie\", a \"Chica\", a \"Foxy\" and a \"Fredbear\" card in your salvage- OR you must control 5 [Spirits].</i><br>This card has +1 JP for each [Spirit] card you control. ONCE per TURN: Kill a card in play whose JP is less then the number of [Spirits] you control minus 1.",
             }, {
-                name: "Micheal Brooks (Novels)",
+                name: "Michael Brooks (Novels)",
                 origin: "Silver Eyes",
                 set: "FCG3-Twisted Tales-00x",
                 credit: "Diana Camero",
