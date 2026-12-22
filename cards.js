@@ -3234,7 +3234,7 @@
                 Jp: "1",
                 power: "30",
                 Map: "Omni",
-                effect: "<br>You may deactivate this card to play a card with [Endo] card from your hand for its cost -20% or an \"Endo\" token in your front row. ONCE PER TURN: You may kill an [Endo] you control to plat an non-[Endo][Animatronic] in its space (Must be able to be played in the space) for its cost -30% and make that card aGGRESSIVe.",
+                effect: "<br>You may deactivate this card to play a card with [Endo] card from your hand for its cost -20% or an \"Endo\" token in your front row. ONCE PER TURN: You may kill an [Endo] you control to play an non-[Endo][Animatronic] in its space (Must be able to be played in the space) for its cost -30% and make that card aGGRESSIVe.",
             },  {
                 name: "Toy Freddy (LLC)",
                 origin: "Help Wanted 1",
