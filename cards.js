@@ -2955,10 +2955,10 @@
                 credit: "Scott Cawthon",
                 rarity: "☆☆",
                 type: "Customization",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dlhmlgx-bbca9d36-8de1-4f7e-aba1-2a5b8e2871b6.png/v1/fit/w_828,h_1086/i_was_the_first_by_siresquawks_dlhmlgx-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGxobWxneC1iYmNhOWQzNi04ZGUxLTRmN2UtYWJhMS0yYTViOGUyODcxYjYucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.GrB_E37IOtaFD5AMKzzG2Wru0GCzwmPU1hjch7eokIE",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dlhmlgx-99ce40cb-8f5c-45f7-bb00-c47f1d728027.png/v1/fit/w_586,h_768/i_was_the_first_by_siresquawks_dlhmlgx-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzY4IiwicGF0aCI6Ii9mL2Y5MmQ1NWNhLTg0NDEtNDMzZS1iODE4LWVlYjE1MmE4YjhlYS9kbGhtbGd4LTk5Y2U0MGNiLThmNWMtNDVmNy1iYjAwLWM0N2YxZDcyODAyNy5wbmciLCJ3aWR0aCI6Ijw9NTg2In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.aRCk_C4eJZK0Glz6JoHfaTWbL57DsD611yczTaRQf-w",
                 power: "10G",
                 Map: "Off Map",
-                effect: "<br>Reveal the top 3 cards of your deck, play a\"Springbonnie\", \"Susie\", or \"Chica\" card to play it for its cost -10% for every 2 cards you discarded with this card's effect, Take 1 Damage to reveal another 3 cards. Repeat taking Damage and revealing cards until you find a card to play. Once you have played a card, discard all cards you revealed this way.",
+                effect: "<br>Reveal the top 3 cards of your deck, play a \"Springbonnie\", \"Chica\", or \"Susie\" card to play it for its cost -10% for every 2 cards you discarded with this card's effect. If you didn't play a card, Take 1 Damage to reveal another 3 cards. Repeat taking Damage and revealing cards until you find a card to play. Once you have played a card, discard all cards you revealed this way.",
             }, {
                 name: "Vent Snare",
                 origin: "Ultimate Custom Night/FNAF 3",
