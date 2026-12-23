@@ -4373,11 +4373,11 @@
                 rarity: "☆☆",
                 design: "Child/Humanoid",
                 type: "Illusion",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dn5gfsn-170983b9-1621-43d5-bb1f-9226e6272718.png/v1/fit/w_828,h_1086/nightmare_bb_llc_by_siresquawks_dn5gfsn-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZG41Z2Zzbi0xNzA5ODNiOS0xNjIxLTQzZDUtYmIxZi05MjI2ZTYyNzI3MTgucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.MyVLO87IQp0zX4DR8LMPdaRzKBydgzD9-7J7rM-zz-U",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dn5gfsn-9e14c135-7ee6-44cb-9dda-3d9c12b9e267.png/v1/fit/w_828,h_1086/nightmare_bb_llc_by_siresquawks_dn5gfsn-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZG41Z2Zzbi05ZTE0YzEzNS03ZWU2LTQ0Y2ItOWRkYS0zZDljMTJiOWUyNjcucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.JtjMSGK146iK-t9qQWdULKGKxQGCd6ZWD9EuPG5XmXc",
                 Jp: "4",
                 power: "60",
                 Map: "Right_Hall",
-                effect: "rETIREd (This card can only Attack through effects). ONCE PER EITHER TURN: When this card would be killed with an effect, negate the effect but reslove the rest of the effect (If possible) and Attack with this card.",
+                effect: "RETIREd (This card can only Attack through effects). ONCE PER EITHER TURN: When this card would be killed with an effect, negate the effect but reslove the rest of the effect (If possible) and Attack with this card.",
             },{
                 name: "Ennard (LLC) \"Funtime Freddy, Foxy, Baby, Ballora, Bon-Bon\"",
                 origin: "Help Wanted 1",
