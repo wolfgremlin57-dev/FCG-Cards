@@ -7212,11 +7212,11 @@
                 rarity: "☆☆☆",
                 design: "Aquatic",
                 type: "Animatronic",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dm1l4nh-7a43c19d-9e70-4ace-801c-a5bdbdbbe1eb.png/v1/fit/w_828,h_1086/felix_the_shark_by_siresquawks_dm1l4nh-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZG0xbDRuaC03YTQzYzE5ZC05ZTcwLTRhY2UtODAxYy1hNWJkYmRiYmUxZWIucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.htaesul7D_rg7-0WePDnxlT0ZF11zZ18mcC88yzRDzY",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/f92d55ca-8441-433e-b818-eeb152a8b8ea/u19i7i.png/v1/fit/w_828,h_1086/felix_the_shark_by_siresquawks_dm1l4nh-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvdS9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvdTE5aTdpLnBuZyIsIndpZHRoIjoiPD05MDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.tO8WwpZSY3IsoqDoacvKKyk4XxPF6K0yc8yuufVqbG8",
                 Jp: "3",
                 power: "60",
                 Map: "OfficeLR",
-                effect: " START OF YOUR TURN: Flip this card face down until the end of your turn. When This card flips sides, Draw 1 card then Discard 1 card from your hand. While this card is face down itt is rETIREd. AGONy: DEFENDER (This card can block any attack).<br>This card cannot be killed when Blocking.",
+                effect: " START OF YOUR TURN: Flip this card face down until the end of your turn. When This card flips sides, Discard the Top 2 cards of your deck. If an [Aquatic], {Agony}, or [Human] was discarded, add it to this card's Stack. While this card is face down it is rETIREd. AGONy: START OF OPPONENTS TURN: You may discard a card from this Stack to make this card a {dEFENDEr} that can't be killed when fighting for the turn.",
             }, {
                 name: "Dr Phineas Taggart",
                 origin: "Fazbear Frights",
