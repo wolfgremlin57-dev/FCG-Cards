@@ -4377,7 +4377,7 @@
                 Jp: "4",
                 power: "60",
                 Map: "Right_Hall",
-                effect: "RETIREd (This card can only Attack through effects). ONCE PER EITHER TURN: When this card would be killed with an effect, negate the effect but reslove the rest of the effect (If possible) and Attack with this card.",
+                effect: "<br>rETIREd (This card can only Attack through effects). ONCE PER EITHER TURN: When this card would be killed with an effect, negate the effect but reslove the rest of the effect (If possible) and Attack with this card.",
             },{
                 name: "Ennard (LLC) \"Funtime Freddy, Foxy, Baby, Ballora, Bon-Bon\"",
                 origin: "Help Wanted 1",
