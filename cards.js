@@ -7216,7 +7216,7 @@
                 Jp: "3",
                 power: "60",
                 Map: "OfficeLR",
-                effect: " START OF YOUR TURN: Flip this card face down until the end of your turn. When This card flips sides, Discard the Top 2 cards of your deck. If an [Aquatic], {Agony}, or [Human] was discarded, add it to this card's Stack. While this card is face down it is rETIREd. AGONy: START OF OPPONENTS TURN: You may discard a card from this Stack to make this card a {dEFENDEr} that can't be killed when fighting for the turn.",
+                effect: " START OF YOUR TURN: Flip this card face down until the end of your turn. When This card flips sides, Discard the Top 2 cards of your deck. If an [Aquatic], {Agony}, or [Human] was discarded, add it to this card's Stack. While this card is face down it is rETIREd. AGONy: START OF YOUR OPPONENT'S TURN: You may discard a card from this Stack to make this card a {dEFENDEr} that can't be killed when fighting for the turn.",
             }, {
                 name: "Dr Phineas Taggart",
                 origin: "Fazbear Frights",
