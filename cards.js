@@ -6840,20 +6840,20 @@
                 power: "30",
                 Map: "Left_Office",
                 effect: " WHEN PLAYED: Reveal the top 4 cards of your deck, add a [Dog] or {AGONY} card among them to your hand. Then ARCHIVE. AGONY: ONCE PER TURN: Pay 10% to either move the bottom card of your deck to the top of your deck, or place a card in your hand on the bottom of your deck to Draw 1 card.",
-            }, {
+            }, /*{
                 name: "Ella (Frights)",
                 origin: "Fazbear Frights",
                 set: "FCG3-Twisted Tales-00x",
                 credit: "SireSquawks",
                 rarity: "☆",
-                design: "Humaoid/Chiold",
+                design: "Humanoid/Child",
                 type: "Plush",
                 image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dm1e68q-a4c8edf1-c8cd-4aea-854b-35458a684dfc.png/v1/fit/w_828,h_1086/ella__frights__by_siresquawks_dm1e68q-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZG0xZTY4cS1hNGM4ZWRmMS1jOGNkLTRhZWEtODU0Yi0zNTQ1OGE2ODRkZmMucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.0eowLTtU0Scix6gpWyirNzRWu-lhH50dvPkpQqmVMRg",
                 Jp: "0",
                 power: "30",
                 Map: "OfficeLR",
                 effect: " START OF YOUR TURN: If you have 10% or less power, Gain 10%. Raise this effect's Range by 10% for each card in your largest STACK. AGONY: WHEN PLAYED: (or added to a STACK) If you don't control an \"Eleanor\" card, or a card with a STACK, take 1 damage to play an \"Eleanor\" from your deck for its cost. If you do have an \"Eleanor\", reveal the top 3 cards of your deck and add an {AGONY:} card among them, then ARCHIVE the rest of the cards.",
-            }, {
+            },*/ {
                 name: "Plushtrap Chaser",
                 origin: "Fazbear Frights",
                 set: "FCG3-Twisted Tales-00x",
