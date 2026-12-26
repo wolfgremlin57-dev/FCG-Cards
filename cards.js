@@ -1978,7 +1978,7 @@
                 Map: "Off Map",
                 effect: "<br>If you control a \"Bonnie\" card deal 1 damage. If your front row is entirely filled with \"Bonnie\" cards deal 1 more damage, and your entire map is filled with \"Bonnie\" cards- deal 1 more damage",
             }, {
-                name: "Unscerw",
+                name: "Unscrew",
                 origin: "FNAF World",
                 set: "FCG1-Cawthon Chaos-151",
                 credit: "Scott Cawthon",
