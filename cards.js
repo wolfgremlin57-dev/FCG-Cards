@@ -7359,7 +7359,7 @@
                 Jp: "2",
                 power: "60",
                 Map: "Off Map",
-                effect: "<br>When an {AGONY} card is killed, add that card from your salvage to this card's STACK. When this card would be removed from play, you may discard a card from your hand to negate the effect. If this card has 8 or more cards in its STACK, you may flip it over and move it to your Map (If Possible). AGONy: When you play an {AGONY} card, you may deactivate this card to Gain 20%.<brWhen this card an {AGONY} effect, discard the card use from the STACK.",
+                effect: "<br>When an {AGONY} card is killed, add that card from your salvage to this card's STACK. When this card would be removed from play, you may discard a card from your hand to negate the effect. If this card has 8 or more cards in its STACK, you may flip it over and move it to your Map (If Possible). AGONy: When you play an {AGONY} card, you may deactivate this card to Gain 20%.<br>When this card an {AGONY} effect, discard the card use from the STACK.",
             }, {
                 name: "Eleanor (Monstrosity Form)",
                 origin: "Fazbear Frights",
