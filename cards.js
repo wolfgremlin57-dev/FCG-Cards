@@ -1486,7 +1486,7 @@
                 Jp: "3",
                 power: "60",
                 Map: "Front",
-                effect: " AFTER ATTACKING OR BLOCKING: This card has -1 JP unitl it reactivates",
+                effect: " AFTER ATTACKING OR BLOCKING: This card has -1 JP until it reactivates.",
             }, {
                 name: "Snowcone \"The Frosty Guardian Boss\"",
                 origin: "FNAF World",
