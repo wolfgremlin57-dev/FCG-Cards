@@ -4480,11 +4480,11 @@
                 rarity: "☆",
                 design: "Bear",
                 type: "Game",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/f92d55ca-8441-433e-b818-eeb152a8b8ea/uhwn8.png/v1/fit/w_828,h_1086/fury_glamrock_freddy_by_siresquawks_dnj7cki-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvdS9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvdWh3bjgucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.t_dvlOzsILGmTHKrSZC3xzHeUhajC9_FBjQLfUlvpbo",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/f92d55ca-8441-433e-b818-eeb152a8b8ea/uptsz.png/v1/fit/w_828,h_1086/fury_glamrock_freddy_by_siresquawks_dnj7cki-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvdS9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvdXB0c3oucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.9t4pUiqHLQhO1Rg0MshpnpzCFwFJ22i6R2lcRuuMuBM",
                 Jp: "2",
                 power: "40",
                 Map: "Right_Hall",
-                effect: " WITH LIGHT: When one of your cards with a \"Light\" Counter is killed, either Gain 10% or return that card to your hand. ONCE PER TURN: Return a \"Glamrock\", [Game], or {Light} card from your salvage to your bottom deck to add a \"Light\" counter to another charater in play.",
+                effect: " WITH LIGHT: When one of your cards with a \"Light\" Counter is killed, either Gain 10% or give this card +1 JP for the turn. ONCE PER TURN: Return a \"Glamrock\", [Game], or {Light} card from your salvage to your bottom deck to add a \"Light\" counter to another charater in play.",
             }, {
                 name: "Fury Glamrock Roxy",
                 origin: "Fury's Rage",
@@ -6840,7 +6840,7 @@
                 power: "30",
                 Map: "Left_Office",
                 effect: " WHEN PLAYED: Reveal the top 4 cards of your deck, add a [Dog] or {AGONY} card among them to your hand. Then ARCHIVE. AGONY: ONCE PER TURN: Pay 10% to either move the bottom card of your deck to the top of your deck, or place a card in your hand on the bottom of your deck to Draw 1 card.",
-            }, /*{
+            }, {
                 name: "Ella (Frights)",
                 origin: "Fazbear Frights",
                 set: "FCG3-Twisted Tales-00x",
@@ -6853,7 +6853,7 @@
                 power: "30",
                 Map: "OfficeLR",
                 effect: " START OF YOUR TURN: If you have 10% or less power, Gain 10%. Raise this effect's Range by 10% for each card in your largest STACK. AGONY: WHEN PLAYED: (or added to a STACK) If you don't control an \"Eleanor\" card, or a card with a STACK, take 1 damage to play an \"Eleanor\" from your deck for its cost. If you do have an \"Eleanor\", reveal the top 3 cards of your deck and add an {AGONY:} card among them, then ARCHIVE the rest of the cards.",
-            },*/ {
+            }, {
                 name: "Plushtrap Chaser",
                 origin: "Fazbear Frights",
                 set: "FCG3-Twisted Tales-00x",
