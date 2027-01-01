@@ -6013,7 +6013,7 @@
                 credit: "Steel Wool",
                 rarity: "☆",
                 type: "Customization",
-                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f92d55ca-8441-433e-b818-eeb152a8b8ea/dhrg914-1426a967-9291-4010-916c-a12c7b92fd40.png/v1/fit/w_828,h_1160/fazforce_foxy_by_siresquawks_dhrg914-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDIwMCIsInBhdGgiOiIvZi9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvZGhyZzkxNC0xNDI2YTk2Ny05MjkxLTQwMTAtOTE2Yy1hMTJjN2I5MmZkNDAucG5nIiwid2lkdGgiOiI8PTMwMDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.YKvNguXG-4YC1gHs_bDQVVH8nNCdCBhWkS-9QOps0J0",
+                image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/f92d55ca-8441-433e-b818-eeb152a8b8ea/u3duam.png/v1/fit/w_828,h_1086/fazforce_foxy_by_siresquawks_dnmkhpk-414w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTE4MCIsInBhdGgiOiIvdS9mOTJkNTVjYS04NDQxLTQzM2UtYjgxOC1lZWIxNTJhOGI4ZWEvdTNkdWFtLnBuZyIsIndpZHRoIjoiPD05MDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.8Fbz4FaWJLEPC9CLmhAhO9irnsDYHZpwgRAlT-N0XRc",
                 power: "_Null",
                 Map: "Off Map",
                 effect: "<br> At the start of your turn, You may reveal your hand. When this card is revealed this way, Add a +1 JP Counter to one of your lowest JP cards on the Map for the turn.  <br> Note: Null cost cards cannot be played normally.",
