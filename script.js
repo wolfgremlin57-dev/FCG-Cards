@@ -46,7 +46,7 @@ function render() {
         
     </div>
     <div class="card-body" hidden>
-        <h3>${card.name?.replace(/\(\?\)/g, "<mark class = 'smallqm'>(\?\)</mark>").replace(/VIRUS/g, "<mark class = 'mediocrepurple'>VIRUS</mark>").replace(/Giga Monty Glamrock Monty: Codebase Zero/g, "<mark class = 'malharegreen'>Giga Monty "Glamrock Monty: Codebase Zero"</mark>") || " "}</h3>
+        <h3>${card.name?.replace(/\(\?\)/g, "<mark class = 'smallqm'>(\?\)</mark>").replace(/VIRUS/g, "<mark class = 'mediocrepurple'>VIRUS</mark>").replace(/Giga Monty Glamrock Monty: Codebase Zero/g, "<mark class = 'malharegreen'>Giga Monty \"Glamrock Monty: Codebase Zero\"</mark>") || " "}</h3>
         ${card.origin ? `<p>Origin: ${card.origin.replace(/{Other}/g, "")}</p>` : ""}
         ${card.set ? `<p>Set/ID: ${card.set}</p>` : ""}
         ${card.credit ? `<p>Artist's Name: ${card.credit}</p>` : ""}
